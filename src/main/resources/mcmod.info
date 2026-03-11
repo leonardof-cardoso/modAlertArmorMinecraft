@@ -1,0 +1,16 @@
+[
+    {
+        "modid": "setmod",
+        "name": "Set Mod",
+        "description": "Um mod para trocar sets de armadura e itens rapidamente usando hotkeys",
+        "version": "1.0",
+        "mcversion": "1.8.9",
+        "url": "",
+        "updateUrl": "",
+        "authorList": ["Seu Nome"],
+        "credits": "",
+        "logoFile": "",
+        "screenshots": [],
+        "dependencies": []
+    }
+]
